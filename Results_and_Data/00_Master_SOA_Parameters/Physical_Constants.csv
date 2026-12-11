@@ -1,0 +1,8 @@
+parameter_id,parameter_name,symbol,value,unit,status,source
+PC001,Speed of light,c,299792458,m/s,Exact,SI definition
+PC002,Planck constant,h,6.62607015e-34,J*s,Exact,SI definition
+PC003,Elementary charge,q,1.602176634e-19,C,Exact,SI definition
+PC004,Boltzmann constant,k_B,1.380649e-23,J/K,Exact,SI definition
+PC005,Reference wavelength,lambda,1.55e-6,m,Model input,Reference operating condition
+PC006,Optical frequency,nu,1.93414489e14,Hz,Derived,c/lambda
+PC007,Photon energy,E_ph,1.28157797e-19,J,Derived,h*c/lambda
