@@ -1,0 +1,7 @@
+source_id,reference_key,research_domain,application,doi,status
+REF001,Connelly2001,SOA modelling,Longitudinal carrier and optical propagation,10.1109/3.910455,Bibliographic metadata verified
+REF002,Connelly2001Correction,SOA modelling,Model correction,10.1109/JQE.2001.937400,Bibliographic metadata verified
+REF003,AlHabash2001,Atmospheric turbulence,Gamma-Gamma irradiance distribution,10.1117/1.1386641,Bibliographic metadata verified
+REF004,Abtahi2006,FSO communication,Saturated amplifier benchmarking,10.1109/JLT.2006.884561,Bibliographic metadata verified
+REF005,SI_Definition,Physical constants,Fundamental SI constants,,Established
+REF006,Reference_Wavelength,Simulation input,1550 nm reference condition,,Model assumption
